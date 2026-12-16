@@ -1,15 +1,15 @@
 <?php
 /**
  * Plugin Name:       LangBlock
- * Plugin URI:        [https://github.com/egegungor/langblock](https://github.com/egegungor/langblock)
+ * Plugin URI:        https://github.com/egegungor/langblock
  * Description:       Lightweight, FSE-native visual language switcher block with dropdown, button & inline list modes, WP Font Library typography, local SVG flags, and optional Polylang integration.
  * Version:           1.0.0
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Author:            Ege Güngör
- * Author URI:        [https://github.com/egegungor](https://github.com/egegungor)
+ * Author URI:        https://github.com/egegungor
  * License:           GPL-2.0-or-later
- * License URI:       [https://www.gnu.org/licenses/gpl-2.0.html](https://www.gnu.org/licenses/gpl-2.0.html)
+ * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       langblock
  *
  * @package LangBlock

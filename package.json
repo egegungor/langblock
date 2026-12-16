@@ -2,14 +2,14 @@
 	"name": "langblock",
 	"version": "1.0.0",
 	"description": "LangBlock – FSE-native, fully editable language switcher block for WordPress with dropdown, button & inline list modes, local SVG flags, and optional Polylang sync.",
-	"homepage": "[https://github.com/egegungor/langblock](https://github.com/egegungor/langblock)",
+	"homepage": "https://github.com/egegungor/langblock",
 	"repository": {
 		"type": "git",
-		"url": "[https://github.com/egegungor/langblock.git](https://github.com/egegungor/langblock.git)"
+		"url": "https://github.com/egegungor/langblock.git"
 	},
 	"author": {
 		"name": "Ege Güngör",
-		"url": "[https://github.com/egegungor](https://github.com/egegungor)"
+		"url": "https://github.com/egegungor"
 	},
 	"license": "GPL-2.0-or-later",
 	"private": true,
