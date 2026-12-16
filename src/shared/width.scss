@@ -1,0 +1,44 @@
+@mixin lb-responsive-width( $selector ) {
+	#{ $selector } {
+		box-sizing: border-box;
+		min-width: 0;
+
+		&.lb-width-auto {
+			width: auto;
+			max-width: 100%;
+			flex-shrink: 0;
+		}
+
+		&.lb-width-full {
+			width: 100%;
+			max-width: 100%;
+		}
+
+		&.lb-has-custom-width {
+			margin-inline: auto;
+			max-width: 100%;
+
+			&:not(.lb-editor-root) {
+				@media (min-width: 1025px) {
+					width: var(--lb-width-d, 100%);
+				}
+				@media (min-width: 768px) and (max-width: 1024px) {
+					width: var(--lb-width-t, 100%);
+				}
+				@media (max-width: 767px) {
+					width: var(--lb-width-m, 100%);
+				}
+			}
+
+			&.lb-editor-root[data-lb-device="desktop"] {
+				width: var(--lb-width-d, 100%);
+			}
+			&.lb-editor-root[data-lb-device="tablet"] {
+				width: var(--lb-width-t, 100%);
+			}
+			&.lb-editor-root[data-lb-device="mobile"] {
+				width: var(--lb-width-m, 100%);
+			}
+		}
+	}
+}

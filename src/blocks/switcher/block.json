@@ -1,0 +1,354 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "langblock/switcher",
+	"version": "1.0.0",
+	"title": "LangBlock Language Switcher",
+	"category": "widgets",
+	"description": "Fully editable FSE language switcher block with dropdown, single button & inline list modes, WP Font Library typography, local SVG flags, and optional Polylang sync.",
+	"keywords": [
+		"language",
+		"switcher",
+		"polylang",
+		"translation",
+		"header",
+		"navigation",
+		"langblock"
+	],
+	"textdomain": "langblock",
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"customClassName": true,
+		"spacing": {
+			"margin": true,
+			"padding": false
+		}
+	},
+	"attributes": {
+		"sourceMode": {
+			"type": "string",
+			"default": "manual"
+		},
+		"items": {
+			"type": "array",
+			"default": [
+				{
+					"code": "TR",
+					"label": "Türkçe",
+					"url": "/",
+					"flagCode": "tr",
+					"customFlagId": 0,
+					"customFlagUrl": "",
+					"isCurrent": true,
+					"openInNewTab": false
+				},
+				{
+					"code": "EN",
+					"label": "English",
+					"url": "/en/",
+					"flagCode": "us",
+					"customFlagId": 0,
+					"customFlagUrl": "",
+					"isCurrent": false,
+					"openInNewTab": false
+				}
+			],
+			"items": {
+				"type": "object"
+			}
+		},
+		"hideCurrent": {
+			"type": "boolean",
+			"default": true
+		},
+		"pllHideUntranslated": {
+			"type": "boolean",
+			"default": false
+		},
+		"pllForceHome": {
+			"type": "boolean",
+			"default": true
+		},
+		"pllHideEmpty": {
+			"type": "boolean",
+			"default": false
+		},
+		"englishFlag": {
+			"type": "string",
+			"default": "us"
+		},
+		"flagOverrides": {
+			"type": "string",
+			"default": ""
+		},
+		"modeDesktop": {
+			"type": "string",
+			"default": "dropdown"
+		},
+		"modeTablet": {
+			"type": "string",
+			"default": "dropdown"
+		},
+		"modeMobile": {
+			"type": "string",
+			"default": "button"
+		},
+		"alignDesktop": {
+			"type": "string",
+			"default": "right"
+		},
+		"alignTablet": {
+			"type": "string",
+			"default": "right"
+		},
+		"alignMobile": {
+			"type": "string",
+			"default": "left"
+		},
+		"widthMode": {
+			"type": "string",
+			"default": "auto"
+		},
+		"widthDesktop": {
+			"type": "number",
+			"default": 100
+		},
+		"widthTablet": {
+			"type": "number",
+			"default": 100
+		},
+		"widthMobile": {
+			"type": "number",
+			"default": 100
+		},
+		"labelFormat": {
+			"type": "string",
+			"default": "full"
+		},
+		"showFlag": {
+			"type": "boolean",
+			"default": true
+		},
+		"flagPosition": {
+			"type": "string",
+			"default": "left"
+		},
+		"flagShape": {
+			"type": "string",
+			"default": "rounded"
+		},
+		"flagSize": {
+			"type": "number",
+			"default": 20
+		},
+		"itemGap": {
+			"type": "number",
+			"default": 8
+		},
+		"showGlobeFallback": {
+			"type": "boolean",
+			"default": false
+		},
+		"dropdownOpenOnHover": {
+			"type": "boolean",
+			"default": false
+		},
+		"showChevron": {
+			"type": "boolean",
+			"default": true
+		},
+		"chevronSize": {
+			"type": "number",
+			"default": 14
+		},
+		"chevronStrokeWidth": {
+			"type": "number",
+			"default": 2
+		},
+		"dropdownAlign": {
+			"type": "string",
+			"default": "right"
+		},
+		"dropdownOffset": {
+			"type": "number",
+			"default": 8
+		},
+		"dropdownMinWidth": {
+			"type": "number",
+			"default": 150
+		},
+		"inlineGap": {
+			"type": "number",
+			"default": 10
+		},
+		"inlineSeparator": {
+			"type": "string",
+			"default": "none"
+		},
+		"inlineSeparatorColor": {
+			"type": "string",
+			"default": ""
+		},
+		"fontFamily": {
+			"type": "string",
+			"default": ""
+		},
+		"fontSize": {
+			"type": "string",
+			"default": ""
+		},
+		"fontWeight": {
+			"type": "string",
+			"default": ""
+		},
+		"fontStyle": {
+			"type": "string",
+			"default": ""
+		},
+		"lineHeight": {
+			"type": "string",
+			"default": ""
+		},
+		"letterSpacing": {
+			"type": "string",
+			"default": ""
+		},
+		"textTransform": {
+			"type": "string",
+			"default": ""
+		},
+		"dropdownFontSize": {
+			"type": "string",
+			"default": ""
+		},
+		"dropdownFontWeight": {
+			"type": "string",
+			"default": ""
+		},
+		"btnPaddingY": {
+			"type": "number",
+			"default": 7
+		},
+		"btnPaddingX": {
+			"type": "number",
+			"default": 12
+		},
+		"btnBorderWidth": {
+			"type": "number",
+			"default": 0
+		},
+		"btnBorderRadius": {
+			"type": "number",
+			"default": 8
+		},
+		"btnShadow": {
+			"type": "string",
+			"default": "none"
+		},
+		"btnTextColor": {
+			"type": "string",
+			"default": ""
+		},
+		"btnBgColor": {
+			"type": "string",
+			"default": ""
+		},
+		"btnBorderColor": {
+			"type": "string",
+			"default": ""
+		},
+		"btnHoverTextColor": {
+			"type": "string",
+			"default": ""
+		},
+		"btnHoverBgColor": {
+			"type": "string",
+			"default": ""
+		},
+		"btnHoverBorderColor": {
+			"type": "string",
+			"default": ""
+		},
+		"inlineActiveTextColor": {
+			"type": "string",
+			"default": ""
+		},
+		"inlineActiveBgColor": {
+			"type": "string",
+			"default": ""
+		},
+		"inlineActiveBorderColor": {
+			"type": "string",
+			"default": ""
+		},
+		"dropdownPadding": {
+			"type": "number",
+			"default": 6
+		},
+		"dropdownItemPaddingY": {
+			"type": "number",
+			"default": 8
+		},
+		"dropdownItemPaddingX": {
+			"type": "number",
+			"default": 12
+		},
+		"dropdownItemGap": {
+			"type": "number",
+			"default": 2
+		},
+		"dropdownBorderWidth": {
+			"type": "number",
+			"default": 1
+		},
+		"dropdownBorderRadius": {
+			"type": "number",
+			"default": 10
+		},
+		"dropdownItemRadius": {
+			"type": "number",
+			"default": 6
+		},
+		"dropdownShadow": {
+			"type": "string",
+			"default": "md"
+		},
+		"dropdownBgColor": {
+			"type": "string",
+			"default": ""
+		},
+		"dropdownBorderColor": {
+			"type": "string",
+			"default": ""
+		},
+		"dropdownTextColor": {
+			"type": "string",
+			"default": ""
+		},
+		"dropdownHoverTextColor": {
+			"type": "string",
+			"default": ""
+		},
+		"dropdownHoverBgColor": {
+			"type": "string",
+			"default": ""
+		},
+		"dropdownActiveTextColor": {
+			"type": "string",
+			"default": ""
+		},
+		"dropdownActiveBgColor": {
+			"type": "string",
+			"default": ""
+		},
+		"ariaLabel": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"render": "file:./render.php"
+}
